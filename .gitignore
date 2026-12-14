@@ -1,0 +1,29 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+backend/data/runtime/
+backup_pre_upgrade_*/
+validation/playwright-artifacts/
+validation/playwright-results.json
+
+# Old (first) video pipeline: kept locally, not part of the submission
+mobilink_production/output/
+mobilink_production/captures/
+mobilink_production/illustrations/
+mobilink_production/capture.py
+mobilink_production/render.py
+mobilink_production/scenes.json
+mobilink_production/motion.html
+mobilink_production/motion.css
+mobilink_production/motion.js
+WFEO_Hackathon_2027_MOBILINK_Video_Pack.md
+
+# WFEO video build intermediates
+mobilink_production/output_wfeo/clips/
+mobilink_production/output_wfeo/voice/
+mobilink_production/output_wfeo/cards/
+mobilink_production/output_wfeo/clip_offsets.json

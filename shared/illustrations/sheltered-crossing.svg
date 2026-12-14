@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none">
+  <defs>
+    <linearGradient id="roof" x1="67" y1="61" x2="255" y2="96" gradientUnits="userSpaceOnUse"><stop stop-color="#FBFAF4"/><stop offset="1" stop-color="#D9E8DD"/></linearGradient>
+    <filter id="shadow" x="45" y="54" width="237" height="157" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="164" cy="198" rx="104" ry="12" fill="#183129" opacity=".15" filter="url(#shadow)"/>
+  <path d="M65 84 128 48h135l-64 36H65Z" fill="url(#roof)"/>
+  <path d="M65 84h134v12H65z" fill="#ADC8B5"/>
+  <path d="m199 84 64-36v12l-64 36V84Z" fill="#C4D8CA"/>
+  <path d="M77 96v76m108-76v76m68-111v111" stroke="#70967B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M70 177h202" stroke="#A3B99F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M95 182h28v8H95zm38 0h28v8h-28zm38 0h28v8h-28zm38 0h28v8h-28z" fill="#F8F7F2"/>
+  <path d="M90 146h11v27H90zm27-8h11v35h-11zm28 9h11v24h-11z" fill="#D4BE96"/>
+  <path d="M241 115h16v45h-16z" fill="#E2F1E7"/>
+  <circle cx="249" cy="106" r="10" fill="#F5DDA7"/>
+  <path d="M250 160v15m-4-3h8" stroke="#74927B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M84 197h167" stroke="#D9CBB0" stroke-width="8" stroke-linecap="round"/>
+</svg>

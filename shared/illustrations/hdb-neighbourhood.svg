@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 310" fill="none">
+  <defs>
+    <linearGradient id="podiumTop" x1="140" y1="158" x2="387" y2="249" gradientUnits="userSpaceOnUse"><stop stop-color="#F6F5ED"/><stop offset="1" stop-color="#D6E6D8"/></linearGradient>
+    <linearGradient id="podiumFront" x1="144" y1="210" x2="261" y2="283" gradientUnits="userSpaceOnUse"><stop stop-color="#D5E4D6"/><stop offset="1" stop-color="#AFC9B2"/></linearGradient>
+    <linearGradient id="towerFront" x1="220" y1="73" x2="329" y2="228" gradientUnits="userSpaceOnUse"><stop stop-color="#F9F7EF"/><stop offset="1" stop-color="#D6E2D5"/></linearGradient>
+    <linearGradient id="towerSide" x1="329" y1="74" x2="416" y2="208" gradientUnits="userSpaceOnUse"><stop stop-color="#C8D9C9"/><stop offset="1" stop-color="#9CB89F"/></linearGradient>
+    <linearGradient id="towerRoof" x1="223" y1="47" x2="416" y2="102" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFDF7"/><stop offset="1" stop-color="#DDE9DC"/></linearGradient>
+    <filter id="ambient" x="30" y="12" width="477" height="291" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="lifted" x="-20%" y="-20%" width="150%" height="160%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#183129" flood-opacity=".16"/></filter>
+  </defs>
+  <ellipse cx="273" cy="266" rx="190" ry="19" fill="#183129" opacity=".16" filter="url(#ambient)"/>
+  <g filter="url(#lifted)">
+    <path d="m79 198 220-128 171 87-220 129L79 198Z" fill="#E2F1E7" stroke="#F8F7F2" stroke-width="4" stroke-linejoin="round"/>
+    <path d="m79 198 171 88v13L79 212v-14Z" fill="url(#podiumFront)"/>
+    <path d="m250 286 220-129v13L250 299v-13Z" fill="#AFC7B1"/>
+    <path d="m188 105 53-31 99 51-53 31-99-51Z" fill="#F9F7EF" stroke="#FFFDF7" stroke-width="3" stroke-linejoin="round"/>
+    <path d="m188 105 99 51v94l-99-51v-94Z" fill="url(#towerFront)" stroke="#D7E3D6" stroke-width="2" stroke-linejoin="round"/>
+    <path d="m287 156 53-31v94l-53 31v-94Z" fill="#ADC4AE" stroke="#9EB79F" stroke-width="2" stroke-linejoin="round"/>
+    <path d="m188 105 53-31 99 51-53 31-99-51Z" fill="url(#towerRoof)"/>
+    <path d="m205 111 19 10v17l-19-10v-17Zm32 17 19 10v17l-19-10v-17Zm32 17 9 5v17l-9-5v-17Zm-64 17 19 10v17l-19-10v-17Zm32 17 19 10v17l-19-10v-17Zm32 17 9 5v17l-9-5v-17Z" fill="#9EBEAC" stroke="#F5F8F1" stroke-width="2" stroke-linejoin="round"/>
+    <path d="m296 152 13-8v17l-13 8v-17Zm0 31 13-8v17l-13 8v-17Zm0 31 13-8v17l-13 8v-17Zm22-44 13-8v17l-13 8v-17Zm0 31 13-8v17l-13 8v-17Z" fill="#86A995" stroke="#D5E4D7" stroke-width="2" stroke-linejoin="round"/>
+    <path d="m343 131 42-25 69 36-42 25-69-36Z" fill="#F7F4E9" stroke="#FFFDF7" stroke-width="3" stroke-linejoin="round"/>
+    <path d="m343 131 69 36v68l-69-36v-68Z" fill="#E7EFE4"/>
+    <path d="m412 167 42-25v68l-42 25v-68Z" fill="#A8C0AA"/>
+    <path d="m356 139 17 9v15l-17-9v-15Zm29 15 17 9v15l-17-9v-15Zm-29 12 17 9v15l-17-9v-15Zm29 15 17 9v15l-17-9v-15Z" fill="#A5C4B3" stroke="#F5F8F1" stroke-width="2"/>
+    <path d="m419 171 13-8v15l-13 8v-15Zm0 25 13-8v15l-13 8v-15Zm22-38 7-4v15l-7 4v-15Zm0 25 7-4v15l-7 4v-15Z" fill="#86A995" stroke="#D5E4D7" stroke-width="2"/>
+    <path d="M121 203c12-23 30-30 47-20 12 7 15 21 9 36l-27 16c-19-4-31-15-29-32Z" fill="#88AC84"/>
+    <path d="M135 211v36m-3-15-12 13m12-13 13 14" stroke="#628969" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="139" cy="190" r="18" fill="#92B58C"/><circle cx="161" cy="194" r="14" fill="#A7C39A"/>
+    <path d="M395 229c7-21 22-29 36-22 13 6 16 19 10 34l-22 13c-15-4-25-13-24-25Z" fill="#84A97F"/>
+    <path d="M413 234v24m-3-10-9 10m9-10 10 10" stroke="#628969" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="411" cy="215" r="16" fill="#91B38A"/><circle cx="431" cy="218" r="13" fill="#A4C198"/>
+    <path d="m230 248 44 23m-18-8 7-4m-19-3 7-4" stroke="#FFFDF7" stroke-width="5" stroke-linecap="round" opacity=".88"/>
+    <path d="M116 188 298 82m-86 172 174-102" stroke="#FFFDF7" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+  </g>
+</svg>

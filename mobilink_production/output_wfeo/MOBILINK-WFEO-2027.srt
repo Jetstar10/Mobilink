@@ -1,0 +1,491 @@
+1
+00:00:00,447 --> 00:00:02,530
+For an older adult, or someone using a
+
+2
+00:00:02,550 --> 00:00:04,609
+wheelchair or a walking frame, a trip
+
+3
+00:00:04,629 --> 00:00:06,677
+across Singapore raises questions most
+
+4
+00:00:06,697 --> 00:00:08,190
+route apps never answer.
+
+5
+00:00:08,843 --> 00:00:10,430
+How far will I really walk?
+
+6
+00:00:11,086 --> 00:00:13,216
+Where do I change trains, and which way do
+
+7
+00:00:13,236 --> 00:00:16,265
+I go? Is the next bus crowded, and is the
+
+8
+00:00:16,285 --> 00:00:17,521
+wheelchair space free?
+
+9
+00:00:18,177 --> 00:00:20,138
+And can I trust what the app tells me?
+
+10
+00:00:21,797 --> 00:00:23,517
+The WFEO Hackathon challenges engineers to
+
+11
+00:00:23,537 --> 00:00:25,013
+make mobility inclusive.
+
+12
+00:00:25,033 --> 00:00:27,626
+Our answer is MOBILINK:
+
+13
+00:00:27,646 --> 00:00:30,045
+a public-transport companion that plans
+
+14
+00:00:30,065 --> 00:00:32,165
+around each person's limits, explains
+
+15
+00:00:32,296 --> 00:00:34,612
+every step in plain language, and is
+
+16
+00:00:34,632 --> 00:00:36,505
+honest about what is real, what is
+
+17
+00:00:36,525 --> 00:00:38,439
+estimated, and what is unknown.
+
+18
+00:00:40,097 --> 00:00:42,051
+The passenger app is designed for older
+
+19
+00:00:42,071 --> 00:00:44,931
+users: large text, big touch targets,
+
+20
+00:00:45,003 --> 00:00:47,466
+strong contrast and five simple tabs.
+
+21
+00:00:48,119 --> 00:00:50,272
+Every piece of information carries a label
+
+22
+00:00:50,292 --> 00:00:52,316
+showing whether it is live, static,
+
+23
+00:00:52,336 --> 00:00:54,461
+estimated, reported or simulated.
+
+24
+00:00:56,117 --> 00:00:57,907
+Travellers first tell MOBILINK what they
+
+25
+00:00:57,927 --> 00:01:00,813
+can manage. Instead of one vague walking
+
+26
+00:01:00,833 --> 00:01:02,116
+limit, there are two:
+
+27
+00:01:02,258 --> 00:01:04,119
+the longest walk without a break, and the
+
+28
+00:01:04,139 --> 00:01:05,890
+total walking for the whole trip.
+
+29
+00:01:06,546 --> 00:01:08,208
+They can also choose how many train
+
+30
+00:01:08,228 --> 00:01:10,311
+changes feel comfortable, and needs such
+
+31
+00:01:10,331 --> 00:01:12,572
+as step-free routes or places to rest.
+
+32
+00:01:14,247 --> 00:01:16,481
+Now a real trip, from Tampines Mall to
+
+33
+00:01:16,501 --> 00:01:18,077
+MacPherson Community Club.
+
+34
+00:01:18,729 --> 00:01:20,871
+MOBILINK searches the actual MRT network
+
+35
+00:01:20,891 --> 00:01:23,172
+with a shortest-path algorithm, and routes
+
+36
+00:01:23,192 --> 00:01:25,088
+each walk along OpenStreetMap footpaths.
+
+37
+00:01:25,108 --> 00:01:26,770
+The recommendation:
+
+38
+00:01:26,790 --> 00:01:30,801
+a 349 metre walk, the Downtown Line from
+
+39
+00:01:30,821 --> 00:01:33,242
+Tampines towards Bukit Panjang, then a 591
+
+40
+00:01:33,262 --> 00:01:35,690
+metre walk from Mattar.
+
+41
+00:01:36,346 --> 00:01:38,167
+The card explains why it fits:
+
+42
+00:01:38,215 --> 00:01:40,181
+every walk, and the total, is within the
+
+43
+00:01:40,201 --> 00:01:41,333
+traveller's limits.
+
+44
+00:01:42,987 --> 00:01:44,871
+Train legs show the line in its official
+
+45
+00:01:44,891 --> 00:01:47,254
+colour, the station codes, the direction
+
+46
+00:01:47,274 --> 00:01:50,148
+to board, and every stop on the way.
+
+47
+00:01:50,168 --> 00:01:53,209
+When a change is needed, MOBILINK says it
+
+48
+00:01:53,229 --> 00:01:55,534
+plainly: change trains at Bugis, from DT14
+
+49
+00:01:55,554 --> 00:01:57,695
+on the Downtown Line to EW12 on the
+
+50
+00:01:57,715 --> 00:01:59,576
+East-West Line, towards Pasir Ris.
+
+51
+00:01:59,596 --> 00:02:02,543
+Interchange walking time and lift access
+
+52
+00:02:02,563 --> 00:02:04,949
+are not in our data, so they are marked
+
+53
+00:02:04,969 --> 00:02:06,463
+unknown, never guessed.
+
+54
+00:02:08,127 --> 00:02:10,356
+Long lists of directions are overwhelming,
+
+55
+00:02:10,522 --> 00:02:13,188
+so each walk becomes a step-by-step guide:
+
+56
+00:02:13,209 --> 00:02:15,361
+one instruction at a time, a large arrow,
+
+57
+00:02:15,381 --> 00:02:17,651
+the distance to the next turn, and big
+
+58
+00:02:17,671 --> 00:02:19,844
+Previous and Next buttons.
+
+59
+00:02:19,864 --> 00:02:22,029
+Without reliable GPS, MOBILINK never
+
+60
+00:02:22,049 --> 00:02:23,367
+assumes a step is done;
+
+61
+00:02:23,486 --> 00:02:25,096
+the traveller moves on when ready.
+
+62
+00:02:26,767 --> 00:02:28,663
+For people who find flat maps hard to
+
+63
+00:02:28,683 --> 00:02:30,789
+read, the same walk can be seen in 3D,
+
+64
+00:02:30,809 --> 00:02:33,265
+using real building footprints and heights
+
+65
+00:02:33,285 --> 00:02:34,487
+from OpenStreetMap.
+
+66
+00:02:35,151 --> 00:02:36,884
+Buildings without height data are marked
+
+67
+00:02:36,904 --> 00:02:39,220
+as estimated, so landmarks match what the
+
+68
+00:02:39,240 --> 00:02:40,313
+traveller will see.
+
+69
+00:02:41,997 --> 00:02:44,009
+The 3D walking guide turns the real route
+
+70
+00:02:44,029 --> 00:02:45,808
+into a friendly scene, with numbered
+
+71
+00:02:45,828 --> 00:02:48,355
+waypoints, large arrows and a walk-through
+
+72
+00:02:48,375 --> 00:02:51,740
+playback. We never draw ramps, benches or
+
+73
+00:02:51,760 --> 00:02:53,604
+crossings we cannot verify.
+
+74
+00:02:54,271 --> 00:02:55,683
+The trees are illustrative;
+
+75
+00:02:55,790 --> 00:02:56,851
+the route is real.
+
+76
+00:02:58,517 --> 00:03:00,653
+Location sharing is built for trust.
+
+77
+00:03:01,306 --> 00:03:03,675
+MOBILINK shows how accurate each fix is,
+
+78
+00:03:03,712 --> 00:03:06,222
+in metres, with a circle and a time stamp.
+
+79
+00:03:06,878 --> 00:03:09,124
+When accuracy is poor, it asks before
+
+80
+00:03:09,144 --> 00:03:10,404
+using it as the start.
+
+81
+00:03:11,060 --> 00:03:12,904
+And stop sharing really stops:
+
+82
+00:03:12,964 --> 00:03:14,872
+the marker, the circle and everything
+
+83
+00:03:14,892 --> 00:03:16,613
+derived from the position disappear at
+
+84
+00:03:16,633 --> 00:03:17,533
+once.
+
+85
+00:03:18,927 --> 00:03:21,442
+In this demonstration, simulated buses run
+
+86
+00:03:21,462 --> 00:03:24,464
+along real roads. Tap a bus to see its
+
+87
+00:03:24,484 --> 00:03:26,602
+stops in order, arrival estimates and
+
+88
+00:03:26,622 --> 00:03:28,436
+crowding, then look inside:
+
+89
+00:03:28,456 --> 00:03:30,721
+a 3D cutaway shows priority seats,
+
+90
+00:03:30,781 --> 00:03:33,022
+wheelchair bays, doors and the ramp,
+
+91
+00:03:33,059 --> 00:03:35,060
+always labelled as simulated, never as
+
+92
+00:03:35,080 --> 00:03:36,270
+live occupancy.
+
+93
+00:03:37,947 --> 00:03:40,083
+Operators use the admin dashboard.
+
+94
+00:03:40,736 --> 00:03:42,760
+Here, an operator marks this bus as
+
+95
+00:03:42,780 --> 00:03:44,869
+crowded, and reports a ramp fault.
+
+96
+00:03:46,527 --> 00:03:48,621
+Within about a second, the passenger sees
+
+97
+00:03:48,641 --> 00:03:50,467
+it, and can decide to wait for the next
+
+98
+00:03:50,487 --> 00:03:53,396
+bus. Even a wheelchair bay being taken
+
+99
+00:03:53,416 --> 00:03:54,454
+shows up live.
+
+100
+00:03:56,117 --> 00:03:58,024
+Travellers can report problems such as a
+
+101
+00:03:58,044 --> 00:04:00,063
+broken lift or a blocked footpath.
+
+102
+00:04:00,728 --> 00:04:02,881
+Reports are saved, and clearly marked as
+
+103
+00:04:02,901 --> 00:04:03,857
+unverified.
+
+104
+00:04:05,517 --> 00:04:07,623
+Staff review each report, and every
+
+105
+00:04:07,643 --> 00:04:09,849
+decision is recorded in an audit trail.
+
+106
+00:04:10,502 --> 00:04:13,000
+Only verified reports change trip advice,
+
+107
+00:04:13,165 --> 00:04:15,155
+so a single wrong report cannot mislead
+
+108
+00:04:15,175 --> 00:04:16,075
+everyone.
+
+109
+00:04:17,557 --> 00:04:19,441
+The dashboard's indicators come straight
+
+110
+00:04:19,461 --> 00:04:21,684
+from the data, with their sources and
+
+111
+00:04:21,704 --> 00:04:24,461
+freshness shown. MOBILINK is ready to
+
+112
+00:04:24,481 --> 00:04:26,307
+connect OneMap journey planning and LTA
+
+113
+00:04:26,327 --> 00:04:28,445
+DataMall live bus arrivals as soon as
+
+114
+00:04:28,465 --> 00:04:29,841
+credentials are provided.
+
+115
+00:04:31,517 --> 00:04:33,635
+MOBILINK supports Sustainable Development
+
+116
+00:04:33,655 --> 00:04:36,216
+Goal 11.2: accessible transport for all,
+
+117
+00:04:36,236 --> 00:04:38,354
+with special attention to older persons
+
+118
+00:04:38,374 --> 00:04:39,452
+and people with disabilities.
+
+119
+00:04:39,472 --> 00:04:42,895
+Our next step is testing with older adults
+
+120
+00:04:42,915 --> 00:04:44,823
+and wheelchair users, and connecting
+
+121
+00:04:44,843 --> 00:04:47,084
+verified accessibility data.
+
+122
+00:04:47,740 --> 00:04:49,870
+MOBILINK: inclusive journeys start with
+
+123
+00:04:49,890 --> 00:04:51,652
+clear, honest information.

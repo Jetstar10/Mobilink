@@ -1,0 +1,289 @@
+{
+ "requestParameters": {
+  "date": "07-11-2023",
+  "preferredRoutes": "1__CC,1__DT,1__EW,1__NE,1__NS,1__PE,1__PW,1__SE,1__SS,1__SW,1__CG,1__BP",
+  "walkReluctance": "2",
+  "fromPlace": "1.320981,103.844150",
+  "transferPenalty": "7200",
+  "maxWalkDistance": "1000",
+  "maxTransfers": "3",
+  "otherThanPreferredRoutesPenalty": "0",
+  "numItineraries": "3",
+  "waitAtBeginningFactor": "0.5",
+  "mode": "TRANSIT,WALK",
+  "arriveBy": "false",
+  "showIntermediateStops": "true",
+  "toPlace": "1.326762,103.8559",
+  "time": "7:35am"
+ },
+ "plan": {
+  "date": 1689032100000,
+  "from": {
+   "name": "Origin",
+   "lon": 103.84415,
+   "lat": 1.320981,
+   "orig": "",
+   "vertexType": "NORMAL"
+  },
+  "to": {
+   "name": "Destination",
+   "lon": 103.8559,
+   "lat": 1.326762,
+   "orig": "",
+   "vertexType": "NORMAL"
+  },
+  "itineraries": [
+   {
+    "duration": 1027,
+    "startTime": 1689032345000,
+    "endTime": 1689033372000,
+    "walkTime": 487,
+    "transitTime": 538,
+    "waitingTime": 2,
+    "walkDistance": 553.93201502772,
+    "walkLimitExceeded": false,
+    "elevationLost": 0,
+    "elevationGained": 0,
+    "transfers": 0,
+    "legs": [
+     {
+      "startTime": 1689032345000,
+      "endTime": 1689032745000,
+      "departureDelay": 0,
+      "arrivalDelay": 0,
+      "realTime": false,
+      "distance": 449.171,
+      "pathway": false,
+      "mode": "WALK",
+      "route": "",
+      "agencyTimeZoneOffset": 28800000,
+      "interlineWithPreviousLeg": false,
+      "from": {
+       "name": "Origin",
+       "lon": 103.84415,
+       "lat": 1.320981,
+       "departure": 1689032345000,
+       "orig": "",
+       "vertexType": "NORMAL"
+      },
+      "to": {
+       "name": "REVIVAL CTR CH",
+       "stopId": "FERRY:50111",
+       "stopCode": "50111",
+       "lon": 103.846554958,
+       "lat": 1.31875833025,
+       "arrival": 1689032745000,
+       "departure": 1689032746000,
+       "stopIndex": 36,
+       "stopSequence": 38,
+       "vertexType": "TRANSIT"
+      },
+      "legGeometry": {
+       "points": "s~`GmayxRa@a@VSDE@CFEHIPOBC@CA?@A\\Y@CnAmAHIBCDEDEDCDCJGFCJCFAHALAh@El@GXCXCF?TCAGC[?EB?JCPA@A@A?AEa@UaAAMB?",
+       "length": 46
+      },
+      "rentedBike": false,
+      "transitLeg": false,
+      "duration": 400,
+      "intermediateStops": [],
+      "steps": [
+       {
+        "distance": 449.171,
+        "relativeDirection": "DEPART",
+        "streetName": "path",
+        "absoluteDirection": "NORTHEAST",
+        "stayOn": false,
+        "area": false,
+        "bogusName": false,
+        "lon": 103.84423137491,
+        "lat": 1.3209015602086,
+        "elevation": []
+       }
+      ],
+      "numIntermediateStops": 1
+     },
+     {
+      "startTime": 1689032746000,
+      "endTime": 1689033284000,
+      "departureDelay": 0,
+      "arrivalDelay": 0,
+      "realTime": false,
+      "distance": 2172.9761154541,
+      "pathway": false,
+      "mode": "BUS",
+      "route": "124",
+      "agencyName": "SBS Transit",
+      "agencyUrl": "http://www.sbstransit.com.sg/",
+      "agencyTimeZoneOffset": 28800000,
+      "routeType": 3,
+      "routeId": "124",
+      "interlineWithPreviousLeg": false,
+      "agencyId": "SBST",
+      "tripId": "124-2-1004",
+      "serviceDate": "20230711",
+      "from": {
+       "name": "REVIVAL CTR CH",
+       "stopId": "FERRY:50111",
+       "stopCode": "50111",
+       "lon": 103.846554958,
+       "lat": 1.31875833025,
+       "arrival": 1689032745000,
+       "departure": 1689032746000,
+       "stopIndex": 36,
+       "stopSequence": 38,
+       "vertexType": "TRANSIT"
+      },
+      "to": {
+       "name": "ST. MICHAEL'S TER",
+       "stopId": "FERRY:52499",
+       "stopCode": "52499",
+       "lon": 103.855372113,
+       "lat": 1.32603759751,
+       "arrival": 1689033284000,
+       "departure": 1689033285000,
+       "stopIndex": 42,
+       "stopSequence": 44,
+       "vertexType": "TRANSIT"
+      },
+      "legGeometry": {
+       "points": "ep`GcpyxRKaACQWuBMaASkBGc@Iy@OuAOuAKmAKgAAs@Ae@?M?O@y@BqCEq@O{@Qm@KSGKcCNM?{BL??kBJQ@qCN{@NKiFE}BAg@?I?C@OVk@H_@?e@CKEWOYQQoB}AwAgA{BgBsB{AiAw@GKAODQj@s@j@s@@_A{AyA??m@k@SGS?[Nq@|@o@x@qAhBi@t@??_AnAOTaARJl@[hDE`@OjB@JHJpClAd@\\^Mh@w@jAv@",
+       "length": 80
+      },
+      "routeShortName": "124",
+      "routeLongName": "SBST BUS 124",
+      "rentedBike": false,
+      "transitLeg": true,
+      "duration": 538,
+      "intermediateStops": [
+       {
+        "name": "NATL SKIN CTR",
+        "stopId": "FERRY:50121",
+        "stopCode": "50121",
+        "lon": 103.849339232,
+        "lat": 1.31930304159,
+        "arrival": 1689032789000,
+        "departure": 1689032819000,
+        "stopIndex": 37,
+        "stopSequence": 39,
+        "vertexType": "TRANSIT"
+       },
+       {
+        "name": "OPP BLK 104",
+        "stopId": "FERRY:50229",
+        "stopCode": "50229",
+        "lon": 103.852834896,
+        "lat": 1.3209576472,
+        "arrival": 1689032891000,
+        "departure": 1689032921000,
+        "stopIndex": 38,
+        "stopSequence": 40,
+        "vertexType": "TRANSIT"
+       },
+       {
+        "name": "BLK 82",
+        "stopId": "FERRY:50991",
+        "stopCode": "50991",
+        "lon": 103.856261453,
+        "lat": 1.32337986006,
+        "arrival": 1689033007000,
+        "departure": 1689033037000,
+        "stopIndex": 39,
+        "stopSequence": 41,
+        "vertexType": "TRANSIT"
+       },
+       {
+        "name": "BLK 29",
+        "stopId": "FERRY:52129",
+        "stopCode": "52129",
+        "lon": 103.859381111,
+        "lat": 1.32544666698,
+        "arrival": 1689033109000,
+        "departure": 1689033139000,
+        "stopIndex": 40,
+        "stopSequence": 42,
+        "vertexType": "TRANSIT"
+       },
+       {
+        "name": "BET BLKS 33/34",
+        "stopId": "FERRY:52109",
+        "stopCode": "52109",
+        "lon": 103.858171111,
+        "lat": 1.32697666701,
+        "arrival": 1689033182000,
+        "departure": 1689033212000,
+        "stopIndex": 41,
+        "stopSequence": 43,
+        "vertexType": "TRANSIT"
+       }
+      ],
+      "steps": [],
+      "numIntermediateStops": 6
+     },
+     {
+      "startTime": 1689033285000,
+      "endTime": 1689033372000,
+      "departureDelay": 0,
+      "arrivalDelay": 0,
+      "realTime": false,
+      "distance": 104.455,
+      "pathway": false,
+      "mode": "WALK",
+      "route": "",
+      "agencyTimeZoneOffset": 28800000,
+      "interlineWithPreviousLeg": false,
+      "from": {
+       "name": "ST. MICHAEL'S TER",
+       "stopId": "FERRY:52499",
+       "stopCode": "52499",
+       "lon": 103.855372113,
+       "lat": 1.32603759751,
+       "arrival": 1689033284000,
+       "departure": 1689033285000,
+       "stopIndex": 42,
+       "stopSequence": 44,
+       "vertexType": "TRANSIT"
+      },
+      "to": {
+       "name": "Destination",
+       "lon": 103.8559,
+       "lat": 1.326762,
+       "arrival": 1689033372000,
+       "orig": "",
+       "vertexType": "NORMAL"
+      },
+      "legGeometry": {
+       "points": "u~aGag{xRBEYQk@a@GE[IOKMIMI",
+       "length": 9
+      },
+      "rentedBike": false,
+      "transitLeg": false,
+      "duration": 87,
+      "intermediateStops": [],
+      "steps": [
+       {
+        "distance": 104.455,
+        "relativeDirection": "DEPART",
+        "streetName": "path",
+        "absoluteDirection": "NORTHEAST",
+        "stayOn": false,
+        "area": false,
+        "bogusName": true,
+        "lon": 103.85537211286,
+        "lat": 1.3260375973322,
+        "elevation": []
+       }
+      ],
+      "numIntermediateStops": 1
+     }
+    ],
+    "tooSloped": false,
+    "fare": "0.99"
+   }
+  ]
+ },
+ "elevationMetadata": {
+  "ellipsoidToGeoidDifference": 7.3773084368695,
+  "geoidElevation": false
+ },
+ "_note": "Sample response copied from the official OneMap API documentation (onemap.gov.sg/apidocs), used only as a contract-test fixture."
+}
